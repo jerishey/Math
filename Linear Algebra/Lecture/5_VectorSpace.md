@@ -558,8 +558,18 @@ $$
 Pull the parameter out:
 
 $$
-x = t\begin{bmatrix} -1 \\ -1 \\ 1 \end{bmatrix} \quad\Longrightarrow\quad
-N(A) = \mathrm{span}\left\{\begin{bmatrix} -1 \\ -1 \\ 1 \end{bmatrix}\right\}
+x = t
+\begin{bmatrix}
+-1 \\ -1 \\ 1
+\end{bmatrix}
+\quad \Longrightarrow \quad
+N(A) =
+\mathrm{span}
+\left\{
+\begin{bmatrix}
+-1 \\ -1 \\ 1
+\end{bmatrix}
+\right\}
 $$
 
 That is a **line** through the origin in $\mathbb{R}^3$. The vector $(-1,-1,1)$ is the **special solution**.

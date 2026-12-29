@@ -670,8 +670,7 @@ x_2
 \begin{bmatrix}
 0 \\ 1 \\ 1
 \end{bmatrix}
-\right\}
-=
+\right\} =
 \left\{
 \begin{bmatrix}
 x_1 \\ x_2 \\ x_1+x_2
