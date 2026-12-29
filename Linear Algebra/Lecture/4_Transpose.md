@@ -147,8 +147,7 @@ Example, swap rows 1 and 2:
 
 $$
 \begin{bmatrix} 0 & 1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{bmatrix}
-\begin{bmatrix} a_1 & a_2 & a_3 \\ b_1 & b_2 & b_3 \\ c_1 & c_2 & c_3 \end{bmatrix}
-=
+\begin{bmatrix} a_1 & a_2 & a_3 \\ b_1 & b_2 & b_3 \\ c_1 & c_2 & c_3 \end{bmatrix} =
 \begin{bmatrix} b_1 & b_2 & b_3 \\ a_1 & a_2 & a_3 \\ c_1 & c_2 & c_3 \end{bmatrix}
 $$
 
@@ -156,8 +155,7 @@ Example, cyclic shift:
 
 $$
 \begin{bmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 1 & 0 & 0 \end{bmatrix}
-\begin{bmatrix} \text{row}_1 \\ \text{row}_2 \\ \text{row}_3 \end{bmatrix}
-=
+\begin{bmatrix} \text{row}_1 \\ \text{row}_2 \\ \text{row}_3 \end{bmatrix} =
 \begin{bmatrix} \text{row}_2 \\ \text{row}_3 \\ \text{row}_1 \end{bmatrix}
 $$
 
@@ -697,27 +695,5 @@ $$
 **Connection to invertibility:** a square $n \times n$ matrix is invertible exactly when $C(A) = \mathbb{R}^n$, meaning $Ax = b$ is solvable for every $b$.
 
 **Connection to earlier parts:** since $P$ only reorders rows, the columns of $P$ are the standard basis vectors in some order, so $C(P) = \mathbb{R}^n$. Also, $C(A^T)$ (the **row space** of $A$) is the column space of the transpose, which links Part B to Part C.
-
----
-
-# `Practice Problems`
-
-**Part A**
-1. Write all $3 \times 3$ permutation matrices and verify that $P^TP = I$ for each.
-2. Find $P$, $L$, and $U$ for $A = \begin{bmatrix} 0 & 1 & 1 \\ 1 & 2 & 3 \\ 2 & 5 & 4 \end{bmatrix}$.
-3. Show that the product of two permutation matrices is a permutation matrix.
-4. How many $5 \times 5$ permutation matrices exist?
-
-**Part B**
-
-5. Compute $(AB)^T$ and $B^TA^T$ for $A = \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}$, $B = \begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix}$ and confirm they agree.
-6. Prove that $A + A^T$ is symmetric for any square matrix $A$.
-7. Is $AB$ symmetric when $A$ and $B$ are both symmetric? (Hint: try a counterexample.)
-
-**Part C**
-
-8. Decide whether each set is a subspace of $\mathbb{R}^3$: (a) all $(x,y,z)$ with $x + y + z = 0$; (b) all $(x,y,z)$ with $x + y + z = 1$; (c) all $(x,y,z)$ with $z = 0$.
-9. Describe $C(A)$ for $A = \begin{bmatrix} 1 & 1 \\ 1 & 1 \end{bmatrix}$ and for $A = \begin{bmatrix} 1 & 0 \\ 1 & 1 \end{bmatrix}$.
-10. Is $b = (1,2,3)$ in the column space of $\begin{bmatrix} 1 & 0 \\ 0 & 1 \\ 1 & 1 \end{bmatrix}$? Explain.
 
 ---
