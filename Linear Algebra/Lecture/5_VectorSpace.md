@@ -199,9 +199,14 @@ $$
 C(A) = \operatorname{span}\{a_1, a_2, \dots, a_n\}
 $$
 
-**Example 1.** $A = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}$. The columns are $(1,0)$ and $(0,1)$. Their combinations give every vector in $\mathbb{R}^2$. So $C(A) = \mathbb{R}^2$.
+**Example 1.** 
+$A = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}$. 
+The columns are $(1,0)$ and $(0,1)$. 
+Their combinations give every vector in $\mathbb{R}^2$. So $C(A) = \mathbb{R}^2$.
 
-**Example 2.** $A = \begin{bmatrix} 1 & 2 \\ 2 & 4 \end{bmatrix}$. The second column $(2,4)$ is twice the first $(1,2)$. Every combination is $x_1(1,2) + x_2(2,4) = (x_1 + 2x_2)\,(1,2)$, which is just a multiple of $(1,2)$. So $C(A)$ is the **line** through $(1,2)$, not the whole plane.
+**Example 2.** 
+$A = \begin{bmatrix} 1 & 2 \\ 2 & 4 \end{bmatrix}$. 
+The second column $(2,4)$ is twice the first $(1,2)$. Every combination is $x_1(1,2) + x_2(2,4) = (x_1 + 2x_2)\,(1,2)$, which is just a multiple of $(1,2)$. So $C(A)$ is the **line** through $(1,2)$, not the whole plane.
 
 The second matrix has two columns but only one *independent* direction. That is the heart of what **rank** means.
 
@@ -250,7 +255,8 @@ $$
 There are two ways to read it:
 
 - **Row picture:** each equation is a line, and we ask where the lines meet.
-- **Column picture:** we ask whether $\begin{bmatrix} 3 \\ 6 \end{bmatrix}$ is a combination of the columns $\begin{bmatrix} 1 \\ 2 \end{bmatrix}$ and $\begin{bmatrix} 2 \\ 4 \end{bmatrix}$.
+- **Column picture:** we ask whether 
+$\begin{bmatrix} 3 \\ 6 \end{bmatrix}$ is a combination of the columns $\begin{bmatrix} 1 \\ 2 \end{bmatrix}$ and $\begin{bmatrix} 2 \\ 4 \end{bmatrix}$.
 
 ### 4.2 Relationship between the columns of $A$ and the vector $b$
 
@@ -301,7 +307,7 @@ The bottom row says $0 = -1$. Impossible, so there is no solution. ✓ (matches 
 **Method 2: the rank test.** The system is consistent if and only if
 
 $$
-\operatorname{rank}(A) = \operatorname{rank}([A \mid b])
+\mathrm{rank}(A) = \mathrm{rank}([A \mid b])
 $$
 
 In words: tacking $b$ on as an extra column does not add a new independent direction.
@@ -554,7 +560,7 @@ Pull the parameter out:
 $$
 x = t\begin{bmatrix} -1 \\ -1 \\ 1 \end{bmatrix}
 \quad\Longrightarrow\quad
-N(A) = \operatorname{span}\left\{\begin{bmatrix} -1 \\ -1 \\ 1 \end{bmatrix}\right\}
+N(A) = \mathrm{span}\left\{\begin{bmatrix} -1 \\ -1 \\ 1 \end{bmatrix}\right\}
 $$
 
 That is a **line** through the origin in $\mathbb{R}^3$. The vector $(-1,-1,1)$ is the **special solution**.
@@ -680,46 +686,6 @@ With $t = 2$ you get $(-1, 2)$; check: $-1\cdot(1,2) + 2\cdot(2,4) = (3, 6)$ ✓
 
 ---
 
-# Putting It All Together
-
-## One matrix, two subspaces
-
-Every $m \times n$ matrix $A$ automatically defines:
-
-| | Lives in | Dimension | Found by |
-|---|---|---|---|
-| $C(A)$ | $\mathbb{R}^m$ | $r$ | Pivot columns of the **original** $A$ |
-| $N(A)$ | $\mathbb{R}^n$ | $n - r$ | Special solutions from free variables |
-
-**Running example** $A = \begin{bmatrix} 1&1&2\\1&2&3\\1&3&4 \end{bmatrix}$, $m = n = 3$, $r = 2$:
-
-| | Column space | Nullspace |
-|---|---|---|
-| Description | Plane $b_1 - 2b_2 + b_3 = 0$ | Line through $(-1,-1,1)$ |
-| Dimension | 2 | 1 |
-| Basis | $(1,1,1),\ (1,2,3)$ | $(-1,-1,1)$ |
-| Check | $2 + 1 = 3 = n$ ✓ | |
-
-## Decision guide
-
-```mermaid
-flowchart TD
-    Q[What are you asked?] --> A{Is this set a subspace?}
-    Q --> B{Can Ax = b be solved?}
-    Q --> C{Find the nullspace}
-    A --> A1[Check: contains 0? closed under +? closed under scalar *?]
-    B --> B1[Row reduce the augmented matrix A | b]
-    B1 --> B2{Any row 0 0 ... 0 | nonzero?}
-    B2 -- Yes --> B3[No solution: b not in C of A]
-    B2 -- No --> B4[Solvable: b is in C of A]
-    C --> C1[Row reduce A]
-    C1 --> C2[Find pivot and free variables]
-    C2 --> C3[Solve for pivot variables in terms of free ones]
-    C3 --> C4[Write as combination of special solutions]
-```
-
----
-
 # Common Mistakes to Avoid
 
 | Mistake | Correction |
@@ -768,34 +734,5 @@ Then $A$ is invertible, and $Ax = b$ has **exactly one** solution for every $b$.
 
 **Q10. Can the column space and nullspace be the same subspace?**
 For a non-square matrix they live in different spaces, so no. For a square matrix they can sometimes coincide (for example $A = \begin{bmatrix} 0&1\\0&0 \end{bmatrix}$ has $C(A) = N(A) = $ the $x$-axis), but this is special.
-
----
-
-# Practice Problems
-
-**Part A: Subspaces**
-
-1. Decide which of these are subspaces of $\mathbb{R}^3$, and justify each: (a) $\{x+y+z=0\}$; (b) $\{x+y+z=1\}$; (c) $\{z=0\}$; (d) $\{x=y=z\}$; (e) $\{x\ge 0\}$.
-2. Explain why a line that does not pass through the origin cannot be a subspace.
-3. Is the set of all vectors $(x, y)$ with $y = x^2$ a subspace of $\mathbb{R}^2$?
-
-**Part B: Column space**
-
-4. For $A = \begin{bmatrix} 1&2\\2&4\\3&6 \end{bmatrix}$, describe $C(A)$ geometrically. Is $b = (2,4,6)$ in $C(A)$? Is $b = (1,0,0)$?
-5. Find the condition on $(b_1, b_2, b_3)$ for $Ax = b$ to be solvable when $A = \begin{bmatrix} 1&0\\0&1\\1&1 \end{bmatrix}$.
-6. What is $C(A)$ if $A$ is a $3\times3$ invertible matrix?
-7. Find the rank of $A = \begin{bmatrix} 1&2&3\\2&4&7\\1&2&4 \end{bmatrix}$ and a basis for $C(A)$.
-
-**Part C: Nullspace**
-
-8. Find $N(A)$ for $A = \begin{bmatrix} 1&2&3\\2&4&6 \end{bmatrix}$. State its dimension and describe it geometrically.
-9. Find special solutions for $A = \begin{bmatrix} 1&1&1&1\\0&1&2&3 \end{bmatrix}$ and write $N(A)$ as a span.
-10. Prove: if $x, y \in N(A)$, then $3x - 5y \in N(A)$.
-11. Why must a $2 \times 5$ matrix have a nonzero vector in its nullspace?
-12. For the running matrix $A = \begin{bmatrix} 1&1&2\\1&2&3\\1&3&4 \end{bmatrix}$, decide whether $x = (1,1,1)$ and $x = (2,2,-2)$ are in $N(A)$.
-
-**Challenge**
-
-13. A $4 \times 6$ matrix has rank 3. State $\dim C(A)$, $\dim N(A)$, and which space each lives in.
 
 ---
