@@ -714,7 +714,9 @@ No. The number $0$ is a scalar. The zero vector $\mathbf 0$ is a vector with eve
 Strictly, no. Vectors in $\mathbb{R}^2$ have 2 entries, and those in $\mathbb{R}^3$ have 3. But the *plane* $\{(x, y, 0)\}$ inside $\mathbb{R}^3$ looks just like $\mathbb{R}^2$, and that plane is a subspace.
 
 **Q4. Can two different matrices have the same column space?**
-Yes. For example $A = \begin{bmatrix} 1 \\ 2 \end{bmatrix}$ and $B = \begin{bmatrix} 2 \\ 4 \end{bmatrix}$ both have the line through $(1,2)$ as their column space.
+Yes. For example 
+$A = \begin{bmatrix} 1 \\ 2 \end{bmatrix}$ and $B = \begin{bmatrix} 2 \\ 4 \end{bmatrix}$
+both have the line through $(1,2)$ as their column space.
 
 **Q5. Does row reduction change the column space?**
 Yes, in general. It changes the column space but keeps the *relationships* between columns (which columns are pivots). That is why we read off pivot positions from the reduced form but take the actual vectors from the original matrix.
@@ -732,6 +734,7 @@ Then $A$ is invertible, and $Ax = b$ has **exactly one** solution for every $b$.
 "Null" means zero. It is the set of inputs that produce a null (zero) output.
 
 **Q10. Can the column space and nullspace be the same subspace?**
-For a non-square matrix they live in different spaces, so no. For a square matrix they can sometimes coincide (for example $A = \begin{bmatrix} 0&1\\0&0 \end{bmatrix}$ has $C(A) = N(A) = $ the $x$-axis), but this is special.
+For a non-square matrix they live in different spaces, so no. For a square matrix they can sometimes coincide (for example 
+$A = \begin{bmatrix} 0&1\\0&0 \end{bmatrix}$ has $C(A) = N(A) = $ the $x$-axis), but this is special.
 
 ---
