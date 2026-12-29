@@ -196,7 +196,7 @@ Other names: $\text{Col}(A)$, $\text{range}(A)$, $\text{im}(A)$.
 The column space *is* the span of the columns:
 
 $$
-C(A) = \operatorname{span}\{a_1, a_2, \dots, a_n\}
+C(A) = \mathrm{span}\{a_1, a_2, \dots, a_n\}
 $$
 
 **Example 1.** 
@@ -558,8 +558,7 @@ $$
 Pull the parameter out:
 
 $$
-x = t\begin{bmatrix} -1 \\ -1 \\ 1 \end{bmatrix}
-\quad\Longrightarrow\quad
+x = t\begin{bmatrix} -1 \\ -1 \\ 1 \end{bmatrix} \quad\Longrightarrow\quad
 N(A) = \mathrm{span}\left\{\begin{bmatrix} -1 \\ -1 \\ 1 \end{bmatrix}\right\}
 $$
 

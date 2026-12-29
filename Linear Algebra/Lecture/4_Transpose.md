@@ -659,7 +659,9 @@ $$
 Columns: $a_1 = (1,0,1)$ and $a_2 = (0,1,1)$. Then
 
 $$
-C(A) = \left\{ x_1\begin{bmatrix} 1 \\ 0 \\ 1 \end{bmatrix} + x_2\begin{bmatrix} 0 \\ 1 \\ 1 \end{bmatrix} \right\} = \left\{ \begin{bmatrix} x_1 \\ x_2 \\ x_1 + x_2 \end{bmatrix} \right\}
+C(A) = \left\{ x_1\begin{bmatrix} 1 \\ 0 \\ 1 \end{bmatrix} + 
+x_2\begin{bmatrix} 0 \\ 1 \\ 1 \end{bmatrix} \right\} = 
+\left\{ \begin{bmatrix} x_1 \\ x_2 \\ x_1 + x_2 \end{bmatrix} \right\}
 $$
 
 This is the plane $z = x + y$ in $\mathbb{R}^3$.
